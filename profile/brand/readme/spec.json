@@ -1,0 +1,142 @@
+{
+  "palette": "obsidian-emerald",
+  "palette_overrides": {
+    "bg": "#111a12",
+    "card": "#18241a",
+    "subcard": "#1e2e1f",
+    "chip": "#213220",
+    "border": "#29382a",
+    "border_light": "#3d563f",
+    "fg": "#e6eee0",
+    "muted": "#a2b19b",
+    "dim": "#798c73",
+    "cyan": "#9cc78a",
+    "blue": "#7eb89a",
+    "violet": "#b6c99b",
+    "teal": "#9fd4a6",
+    "amber": "#c9b97a",
+    "coral": "#d99284"
+  },
+  "attribution": false,
+  "divider": true,
+  "hero": {
+    "wordmark": "Oakfall",
+    "eyebrow": "WRITING STUDIO  \u00b7  OPEN VAULT SPEC",
+    "mark": {
+      "svg_file": "../oakfall-mark.svg",
+      "fill": "#e6eee0",
+      "tile_from": "#2f4a2e",
+      "tile_to": "#18241a",
+      "tile_border": "#4b6b49"
+    },
+    "headline": [
+      "Plain Markdown files.",
+      "Built for long books."
+    ],
+    "headline_second_accent": "cyan",
+    "subtitle": [
+      "Binder, named snapshots, corkboard threads, maps, and compile.",
+      "Everything lives as Markdown, frontmatter, and ordinary git commits."
+    ],
+    "chips": [
+      {
+        "label": "Vault Spec v1",
+        "accent": "cyan"
+      },
+      {
+        "label": "Git Snapshots",
+        "accent": "teal"
+      },
+      {
+        "label": "Apache-2.0",
+        "accent": "blue"
+      }
+    ],
+    "schematic": {
+      "title": "OPEN VAULT CONTRACT",
+      "left": {
+        "title": "MARKDOWN",
+        "sub": "frontmatter"
+      },
+      "center": {
+        "title": "SPEC V1",
+        "sub1": "binder tree",
+        "sub2": "git history"
+      },
+      "right": {
+        "title": "TOOLS",
+        "sub": "portable"
+      },
+      "status": "oakfall.app \u00b7 files stay yours",
+      "status_accent": "teal"
+    }
+  },
+  "nav": [
+    {
+      "label": "oakfall.app",
+      "url": "https://oakfall.app/",
+      "accent": "cyan"
+    },
+    {
+      "label": "Plugin",
+      "url": "https://github.com/Oakfall/plugin",
+      "accent": "teal"
+    },
+    {
+      "label": "Importer",
+      "url": "https://github.com/oakfall/scrivener-to-obsidian",
+      "accent": "blue"
+    },
+    {
+      "label": "Site & Brand",
+      "url": "https://github.com/oakfall/oakfall-site",
+      "accent": "amber"
+    }
+  ],
+  "cards": [
+    {
+      "eyebrow": "PUBLIC  \u00b7  OBSIDIAN CONNECTOR",
+      "title": "Oakfall/plugin",
+      "accent": "cyan",
+      "url": "https://github.com/Oakfall/plugin",
+      "lines": [
+        "Vault spec v1, design docs, roadmap, phase ledger,",
+        "and the modular Obsidian writing connector."
+      ],
+      "footer": "APACHE-2.0  \u00b7  PRE-RELEASE"
+    },
+    {
+      "eyebrow": "PUBLIC  \u00b7  GO STDLIB IMPORTER",
+      "title": "scrivener-to-obsidian",
+      "accent": "teal",
+      "url": "https://github.com/oakfall/scrivener-to-obsidian",
+      "lines": [
+        "Converts Scrivener 3 projects into spec vaults and",
+        "replays every dated snapshot as git history."
+      ],
+      "footer": "ONE STATIC BINARY  \u00b7  READ-ONLY INPUT"
+    },
+    {
+      "eyebrow": "PUBLIC  \u00b7  WEB & BRAND KIT",
+      "title": "oakfall-site",
+      "accent": "blue",
+      "url": "https://github.com/oakfall/oakfall-site",
+      "lines": [
+        "Static pages for oakfall.app, in-browser desk",
+        "preview, Moss palette, and shared brand files."
+      ],
+      "footer": "HTTPS://OAKFALL.APP"
+    },
+    {
+      "eyebrow": "OPENNESS  \u00b7  GUARANTEE",
+      "title": "Files Stay Plain Forever",
+      "accent": "amber",
+      "url": "#what-is-open",
+      "lines": [
+        "Anything that touches your files is Apache-2.0;",
+        "no paid module reads a field open tools cannot."
+      ],
+      "footer": "INDEPENDENT  \u00b7  NO LOCK-IN"
+    }
+  ]
+}

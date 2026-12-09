@@ -17,11 +17,29 @@
     "amber": "#c9b97a",
     "coral": "#d99284"
   },
+  "light_palette": "warm-paper",
+  "light_palette_overrides": {
+    "bg": "#f1f4ec",
+    "card": "#fafcf7",
+    "subcard": "#e6ece0",
+    "chip": "#e1ead9",
+    "border": "#d5ddcd",
+    "border_light": "#b9c5b0",
+    "fg": "#1c261b",
+    "muted": "#4c5948",
+    "dim": "#525f4e",
+    "cyan": "#2f6a3f",
+    "blue": "#3b6654",
+    "violet": "#3a6338",
+    "teal": "#2a5d3b",
+    "amber": "#735912",
+    "coral": "#9c3a2e"
+  },
   "attribution": false,
   "divider": true,
   "hero": {
     "wordmark": "Oakfall",
-    "eyebrow": "WRITING STUDIO  \u00b7  OPEN VAULT SPEC",
+    "eyebrow": "WRITING STUDIO  ·  OPEN VAULT SPEC",
     "mark": {
       "svg_file": "../oakfall-mark.svg",
       "fill": "#e6eee0",
@@ -67,7 +85,7 @@
         "title": "TOOLS",
         "sub": "portable"
       },
-      "status": "oakfall.app \u00b7 files stay yours",
+      "status": "oakfall.app · files stay yours",
       "status_accent": "teal"
     }
   },
@@ -95,7 +113,7 @@
   ],
   "cards": [
     {
-      "eyebrow": "PUBLIC  \u00b7  OBSIDIAN CONNECTOR",
+      "eyebrow": "PUBLIC  ·  OBSIDIAN CONNECTOR",
       "title": "Oakfall/plugin",
       "accent": "cyan",
       "url": "https://github.com/Oakfall/plugin",
@@ -103,10 +121,10 @@
         "Vault spec v1, design docs, roadmap, phase ledger,",
         "and the modular Obsidian writing connector."
       ],
-      "footer": "APACHE-2.0  \u00b7  PRE-RELEASE"
+      "footer": "APACHE-2.0  ·  PRE-RELEASE"
     },
     {
-      "eyebrow": "PUBLIC  \u00b7  GO STDLIB IMPORTER",
+      "eyebrow": "PUBLIC  ·  GO STDLIB IMPORTER",
       "title": "scrivener-to-obsidian",
       "accent": "teal",
       "url": "https://github.com/oakfall/scrivener-to-obsidian",
@@ -114,10 +132,10 @@
         "Converts Scrivener 3 projects into spec vaults and",
         "replays every dated snapshot as git history."
       ],
-      "footer": "ONE STATIC BINARY  \u00b7  READ-ONLY INPUT"
+      "footer": "ONE STATIC BINARY  ·  READ-ONLY INPUT"
     },
     {
-      "eyebrow": "PUBLIC  \u00b7  WEB & BRAND KIT",
+      "eyebrow": "PUBLIC  ·  WEB & BRAND KIT",
       "title": "oakfall-site",
       "accent": "blue",
       "url": "https://github.com/oakfall/oakfall-site",
@@ -128,7 +146,7 @@
       "footer": "HTTPS://OAKFALL.APP"
     },
     {
-      "eyebrow": "OPENNESS  \u00b7  GUARANTEE",
+      "eyebrow": "OPENNESS  ·  GUARANTEE",
       "title": "Files Stay Plain Forever",
       "accent": "amber",
       "url": "#what-is-open",
@@ -136,7 +154,89 @@
         "Anything that touches your files is Apache-2.0;",
         "no paid module reads a field open tools cannot."
       ],
-      "footer": "INDEPENDENT  \u00b7  NO LOCK-IN"
+      "footer": "INDEPENDENT  ·  NO LOCK-IN"
     }
-  ]
+  ],
+  "blocks": {
+    "oakfall-layers": {
+      "type": "diagram",
+      "variant": "layers",
+      "title": "OAKFALL OPEN VAULT LAYERS",
+      "meta": "3 LAYERS · ZERO LOCK-IN",
+      "caption": "FIG 1 — EVERY TOOL READS AND WRITES THE SAME PLAIN MARKDOWN VAULT SPEC",
+      "layers": [
+        {
+          "label": "WRITING TOOLS",
+          "sub": "Public repos & website",
+          "accent": "cyan",
+          "items": ["Oakfall/plugin", "scriv2obsidian", "oakfall.app"],
+          "tag": "APACHE-2.0"
+        },
+        {
+          "label": "VAULT SPEC V1",
+          "sub": "Shared file contract",
+          "accent": "teal",
+          "items": ["Binder order", "YAML frontmatter", "Snapshot trailers"],
+          "tag": "VERSIONED"
+        },
+        {
+          "label": "YOUR FILES",
+          "sub": "Plain folder on disk",
+          "accent": "blue",
+          "items": ["Markdown scenes", "Ordinary git log", "Any sync service"],
+          "tag": "NO DATABASE"
+        }
+      ]
+    },
+    "oakfall-openness-kpis": {
+      "type": "stats",
+      "variant": "monograph",
+      "eyebrow": "OPEN VAULT POSTURE  ·  PRE-RELEASE",
+      "meta": "APACHE-2.0 · FILES STAY YOURS",
+      "caption": "METRICS 1 — SHARED CONTRACT GUARANTEES ACROSS PUBLIC OAKFALL REPOSITORIES",
+      "items": [
+        {
+          "label": "VAULT CONTRACT",
+          "value": "Spec v1",
+          "delta": "open",
+          "detail": "Unknown fields kept",
+          "accent": "cyan"
+        },
+        {
+          "label": "IMPORTER DEPS",
+          "value": "0",
+          "delta": "Go stdlib",
+          "detail": "14 books validated",
+          "accent": "teal"
+        },
+        {
+          "label": "FILE LICENCE",
+          "value": "Apache-2.0",
+          "delta": "forever",
+          "detail": "Everything on disk",
+          "accent": "blue"
+        },
+        {
+          "label": "PROPRIETARY DB",
+          "value": "None",
+          "delta": "plain text",
+          "detail": "Readable without app",
+          "accent": "amber"
+        }
+      ]
+    },
+    "oakfall-openness-callout": {
+      "type": "callout",
+      "variant": "rule",
+      "kind": "important",
+      "badge": "OPENNESS GUARANTEE",
+      "title": "Anything that touches your files is Apache-2.0 and always will be",
+      "lines": [
+        "Gall, compile presets, and relief maps are paid and live outside these repositories;",
+        "nothing in them can read a field that open modules cannot."
+      ],
+      "cta": "WHAT IS OPEN ↗",
+      "url": "#what-is-open"
+    }
+  }
 }
